@@ -2,6 +2,11 @@
 
 Sinema kültürü temalı, gerçek zamanlı çevrim içi 1'e 1 ve tek kişilik Flutter bilgi yarışması uygulaması.
 
+## Android APK İndir
+
+Hazır kurulum dosyası (`v1.0.0`, 53.3 MB):
+- **[Frame-by-Frame-v1.0.0.apk İndir](https://github.com/Anilcee/Frame-by-Frame/raw/main/releases/Frame-by-Frame-v1.0.0.apk)** *(veya repo içinden `releases/Frame-by-Frame-v1.0.0.apk`)*
+
 ## Özellikler
 
 - **Firebase Anonymous Authentication + Kullanıcı Adı:** İlk açılışta e-posta/şifre istemeden anonim oturum açılır ve kullanıcı kendi adını belirler.
