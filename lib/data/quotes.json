@@ -1,0 +1,557 @@
+[
+  {
+    "id": "qt01",
+    "quote": "Sevgi neydi? Sevgi iyilikti, dostluktu, sevgi emekti.",
+    "movie": "Selvi Boylum Al Yazmalım",
+    "options": [
+      "Selvi Boylum Al Yazmalım",
+      "Vesikalı Yarim",
+      "Devlerin Aşkı",
+      "Dila Hanım"
+    ],
+    "correctAnswerIndex": 0,
+    "character": "Asya",
+    "director": "Atıf Yılmaz",
+    "year": 1977,
+    "region": "turkish",
+    "explanation": "Cengiz Aytmatov uyarlamasının finalindeki bu iç ses, Türk sinemasının en bilinen repliklerindendir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt02",
+    "quote": "Bak beyim, sana iki çift lafım var. Paran var, pulun var, her şeyin var. Yakışır mı sana ekmekle oynamak?",
+    "movie": "Bizim Aile",
+    "options": [
+      "Gülen Gözler",
+      "Bizim Aile",
+      "Aile Şerefi",
+      "Mavi Boncuk"
+    ],
+    "correctAnswerIndex": 1,
+    "character": "Yaşar Usta",
+    "director": "Ergin Orbey",
+    "year": 1975,
+    "region": "turkish",
+    "explanation": "Münir Özkul'un canlandırdığı Yaşar Usta'nın Saim Bey'e karşı yaptığı unutulmaz tiradın başlangıcıdır.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt03",
+    "quote": "Okul sadece dört yanı duvarlarla çevrili, tepesinde dam olan yer değildir. Okul her yerdir.",
+    "movie": "Hababam Sınıfı Uyanıyor",
+    "options": [
+      "Bizim Aile",
+      "Neşeli Günler",
+      "Hababam Sınıfı Uyanıyor",
+      "Canım Kardeşim"
+    ],
+    "correctAnswerIndex": 2,
+    "character": "Kel Mahmut",
+    "director": "Ertem Eğilmez",
+    "year": 1976,
+    "region": "turkish",
+    "explanation": "Mahmut Hoca'nın müfettişe karşı öğrencilerini savunduğu sahnede geçen klasik eğitim repliğidir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt04",
+    "quote": "Ateş, su, toprak, tahta!",
+    "movie": "G.O.R.A.",
+    "options": [
+      "A.R.O.G",
+      "Yahşi Batı",
+      "Hokkabaz",
+      "G.O.R.A."
+    ],
+    "correctAnswerIndex": 3,
+    "character": "Arif Işık",
+    "director": "Ömer Faruk Sorak",
+    "year": 2004,
+    "region": "turkish",
+    "explanation": "Arif Işık'ın kutsal taşları sayarken 'hava' yerine 'tahta' demesi Türk komedi sinemasına damga vurmuştur.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt05",
+    "quote": "Korkma, sadece toprağa gideceksin... Sonra sularla birlikte bir çiçeğin bedenine yürüyeceksin.",
+    "movie": "Eşkıya",
+    "options": [
+      "Eşkıya",
+      "Muhsin Bey",
+      "Gönül Yarası",
+      "Av Mevsimi"
+    ],
+    "correctAnswerIndex": 0,
+    "character": "Baran",
+    "director": "Yavuz Turgul",
+    "year": 1996,
+    "region": "turkish",
+    "explanation": "Şener Şen'in canlandırdığı Baran'ın ölümden korkan Cumali'yi teselli ettiği unutulmaz sahnedir.",
+    "difficulty": "orta"
+  },
+  {
+    "id": "qt06",
+    "quote": "Yeşil Vadi bizimdir, kimseye bırakmayız!",
+    "movie": "Tosun Paşa",
+    "options": [
+      "Süt Kardeşler",
+      "Tosun Paşa",
+      "Şabanoğlu Şaban",
+      "Kibar Feyzo"
+    ],
+    "correctAnswerIndex": 1,
+    "character": "Tellioğulları",
+    "director": "Kartal Tibet",
+    "year": 1976,
+    "region": "turkish",
+    "explanation": "Tellioğulları ve Seferoğulları arasındaki Yeşil Vadi rekabeti filmin tüm komedisinin merkezindedir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt07",
+    "quote": "Ağam, bizimle eğleniyir!",
+    "movie": "Kibar Feyzo",
+    "options": [
+      "Züğürt Ağa",
+      "Davaro",
+      "Kibar Feyzo",
+      "Banker Bilo"
+    ],
+    "correctAnswerIndex": 2,
+    "character": "Feyzo",
+    "director": "Atıf Yılmaz",
+    "year": 1978,
+    "region": "turkish",
+    "explanation": "Kemal Sunal'ın canlandırdığı Feyzo'nun Maho Ağa'ya tepki verdiği sahne yıllardır popüler kültürde yaşar.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt08",
+    "quote": "Ona bir oda ver baba, gidecek yeri yok.",
+    "movie": "Babam ve Oğlum",
+    "options": [
+      "Issız Adam",
+      "Dedemin İnsanları",
+      "Ayla",
+      "Babam ve Oğlum"
+    ],
+    "correctAnswerIndex": 3,
+    "character": "Sadık",
+    "director": "Çağan Irmak",
+    "year": 2005,
+    "region": "turkish",
+    "explanation": "Sadık'ın oğlu Deniz için babasına yalvardığı sahne Türk sinemasının en duygusal anlarından biridir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt09",
+    "quote": "Turşu limonla yapılır! — Hayır, sirkeyle yapılır!",
+    "movie": "Neşeli Günler",
+    "options": [
+      "Neşeli Günler",
+      "Gülen Gözler",
+      "Bizim Aile",
+      "Aile Şerefi"
+    ],
+    "correctAnswerIndex": 0,
+    "character": "Kazım Efendi & Saadet Hanım",
+    "director": "Orhan Aksoy",
+    "year": 1978,
+    "region": "turkish",
+    "explanation": "Münir Özkul ve Adile Naşit'in turşu suyu tartışması altı çocuklu aileyi yıllarca ikiye böler.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt10",
+    "quote": "Baba akü yok!",
+    "movie": "Vizontele",
+    "options": [
+      "Organize İşler",
+      "Vizontele",
+      "Hokkabaz",
+      "Eyyvah Eyvah"
+    ],
+    "correctAnswerIndex": 1,
+    "character": "Deli Emin",
+    "director": "Yılmaz Erdoğan & Ömer Faruk Sorak",
+    "year": 2001,
+    "region": "turkish",
+    "explanation": "Deli Emin'in aracın kaputunu açıp akünün çalındığını fark ettiği sahne filmin simgesidir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt11",
+    "quote": "Söz veriyorum, seni almaya geleceğim.",
+    "movie": "Ayla",
+    "options": [
+      "Müslüm",
+      "Kelebeğin Rüyası",
+      "Ayla",
+      "7. Koğuştaki Mucize"
+    ],
+    "correctAnswerIndex": 2,
+    "character": "Süleyman Astsubay",
+    "director": "Can Ulkay",
+    "year": 2017,
+    "region": "turkish",
+    "explanation": "Kore Savaşı'ndan gerçek bir hikâyeye dayanan filmde Süleyman'ın küçük kıza verdiği söz 60 yıl sonra karşılık bulur.",
+    "difficulty": "orta"
+  },
+  {
+    "id": "qt12",
+    "quote": "Aşıksan vur saza, şoförsen bas gaza!",
+    "movie": "Çiçek Abbas",
+    "options": [
+      "Şekerpare",
+      "Kapıcılar Kralı",
+      "Çöpçüler Kralı",
+      "Çiçek Abbas"
+    ],
+    "correctAnswerIndex": 3,
+    "character": "Abbas & Şakir",
+    "director": "Sinan Çetin",
+    "year": 1982,
+    "region": "turkish",
+    "explanation": "İlyas Salman ve Şener Şen'in efsanevi atışma sahnesinden akıllara kazınan minibüsçü repliğidir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt13",
+    "quote": "Yaptım ama bir sor niye yaptım!",
+    "movie": "Banker Bilo",
+    "options": [
+      "Banker Bilo",
+      "Züğürt Ağa",
+      "Namuslu",
+      "Kibar Feyzo"
+    ],
+    "correctAnswerIndex": 0,
+    "character": "Maho",
+    "director": "Ertem Eğilmez",
+    "year": 1980,
+    "region": "turkish",
+    "explanation": "Şener Şen'in canlandırdığı Maho'nun Bilo'yu her kandırışında başvurduğu klasik savunmadır.",
+    "difficulty": "orta"
+  },
+  {
+    "id": "qt14",
+    "quote": "Televizyon alacağız sana Kahraman, hem de en büyüğünden.",
+    "movie": "Canım Kardeşim",
+    "options": [
+      "Selvi Boylum Al Yazmalım",
+      "Canım Kardeşim",
+      "Oh Olsun",
+      "Mavi Boncuk"
+    ],
+    "correctAnswerIndex": 1,
+    "character": "Murat",
+    "director": "Ertem Eğilmez",
+    "year": 1973,
+    "region": "turkish",
+    "explanation": "Tarık Akan ve Halit Akçatepe'nin küçük Kahraman'ın son dileğini yerine getirme çabası filmin kalbidir.",
+    "difficulty": "orta"
+  },
+  {
+    "id": "qt15",
+    "quote": "Lingo lingo, şişeler!",
+    "movie": "7. Koğuştaki Mucize",
+    "options": [
+      "Babam ve Oğlum",
+      "Ayla",
+      "7. Koğuştaki Mucize",
+      "Kelebeğin Rüyası"
+    ],
+    "correctAnswerIndex": 2,
+    "character": "Memo",
+    "director": "Mehmet Ada Öztekin",
+    "year": 2019,
+    "region": "turkish",
+    "explanation": "Memo ile kızı Ova arasındaki özel sevgi şifresi, filmin en çok hatırlanan diyaloglarından biridir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt16",
+    "quote": "Ona reddedemeyeceği bir teklif yapacağım.",
+    "originalQuote": "I'm gonna make him an offer he can't refuse.",
+    "movie": "The Godfather",
+    "options": [
+      "Goodfellas",
+      "Scarface",
+      "Casino",
+      "The Godfather"
+    ],
+    "correctAnswerIndex": 3,
+    "character": "Don Vito Corleone",
+    "director": "Francis Ford Coppola",
+    "year": 1972,
+    "region": "world",
+    "explanation": "Marlon Brando'nun canlandırdığı Vito Corleone'nin bu sözü, sinema tarihinin en ünlü repliklerinden biridir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt17",
+    "quote": "Umut iyi bir şeydir, belki de en iyisi. Ve iyi şeyler asla ölmez.",
+    "originalQuote": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
+    "movie": "The Shawshank Redemption",
+    "options": [
+      "The Shawshank Redemption",
+      "The Green Mile",
+      "Dead Poets Society",
+      "Forrest Gump"
+    ],
+    "correctAnswerIndex": 0,
+    "character": "Andy Dufresne",
+    "director": "Frank Darabont",
+    "year": 1994,
+    "region": "world",
+    "explanation": "Andy'nin Red'e bıraktığı mektupta yer alan bu cümle, filmin ana temasını özetler.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt18",
+    "quote": "Hayat bir kutu çikolata gibidir; içinden ne çıkacağını asla bilemezsin.",
+    "originalQuote": "Life was like a box of chocolates. You never know what you're gonna get.",
+    "movie": "Forrest Gump",
+    "options": [
+      "Cast Away",
+      "Forrest Gump",
+      "The Truman Show",
+      "Big Fish"
+    ],
+    "correctAnswerIndex": 1,
+    "character": "Forrest Gump",
+    "director": "Robert Zemeckis",
+    "year": 1994,
+    "region": "world",
+    "explanation": "Tom Hanks'in otobüs durağındaki bankta söylediği bu söz 1990'lar sinemasının sembolüdür.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt19",
+    "quote": "Neden bu kadar ciddisin?",
+    "originalQuote": "Why so serious?",
+    "movie": "The Dark Knight",
+    "options": [
+      "Joker",
+      "Batman Begins",
+      "The Dark Knight",
+      "V for Vendetta"
+    ],
+    "correctAnswerIndex": 2,
+    "character": "Joker",
+    "director": "Christopher Nolan",
+    "year": 2008,
+    "region": "world",
+    "explanation": "Heath Ledger'a ölümünden sonra Oscar kazandıran Joker performansının imza repliğidir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt20",
+    "quote": "Mavi hapı alırsan hikâye biter. Kırmızı hapı alırsan harikalar diyarında kalırsın.",
+    "originalQuote": "You take the blue pill, the story ends. You take the red pill, you stay in Wonderland.",
+    "movie": "The Matrix",
+    "options": [
+      "Inception",
+      "Blade Runner",
+      "Minority Report",
+      "The Matrix"
+    ],
+    "correctAnswerIndex": 3,
+    "character": "Morpheus",
+    "director": "Lana & Lilly Wachowski",
+    "year": 1999,
+    "region": "world",
+    "explanation": "Morpheus'un Neo'ya sunduğu bu seçim, bilimkurgu sinemasında bir kült metafora dönüşmüştür.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt21",
+    "quote": "İlk kural: Kulüpten kimseye bahsetmemektir.",
+    "originalQuote": "The first rule is: you do not talk about it.",
+    "movie": "Fight Club",
+    "options": [
+      "Fight Club",
+      "Se7en",
+      "American Psycho",
+      "Pulp Fiction"
+    ],
+    "correctAnswerIndex": 0,
+    "character": "Tyler Durden",
+    "director": "David Fincher",
+    "year": 1999,
+    "region": "world",
+    "explanation": "Brad Pitt'in canlandırdığı Tyler Durden'ın bodrum katındaki konuşması filmin en ünlü sahnesidir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt22",
+    "quote": "İşte yine sana bakıyorum, ufaklık.",
+    "originalQuote": "Here's looking at you, kid.",
+    "movie": "Casablanca",
+    "options": [
+      "Gone with the Wind",
+      "Casablanca",
+      "Citizen Kane",
+      "Roman Holiday"
+    ],
+    "correctAnswerIndex": 1,
+    "character": "Rick Blaine",
+    "director": "Michael Curtiz",
+    "year": 1942,
+    "region": "world",
+    "explanation": "Humphrey Bogart'ın Ingrid Bergman'a söylediği bu replik, AFI listesinde ilk 5'te yer alır.",
+    "difficulty": "orta"
+  },
+  {
+    "id": "qt23",
+    "quote": "Bir insanın zihnine yerleştirebileceğin en dirençli parazit nedir? Bir fikir.",
+    "originalQuote": "What is the most resilient parasite? An idea.",
+    "movie": "Inception",
+    "options": [
+      "Shutter Island",
+      "Memento",
+      "Inception",
+      "Tenet"
+    ],
+    "correctAnswerIndex": 2,
+    "character": "Dom Cobb",
+    "director": "Christopher Nolan",
+    "year": 2010,
+    "region": "world",
+    "explanation": "Leonardo DiCaprio'nun canlandırdığı Cobb, bilinçaltına fikir ekmenin tehlikesini bu sözlerle anlatır.",
+    "difficulty": "orta"
+  },
+  {
+    "id": "qt24",
+    "quote": "Eskiden gökyüzüne bakar, yıldızlar arasındaki yerimizi merak ederdik. Şimdi yere bakıp tozdaki yerimizden endişeleniyoruz.",
+    "originalQuote": "We used to look up at the sky and wonder at our place in the stars.",
+    "movie": "Interstellar",
+    "options": [
+      "Gravity",
+      "The Martian",
+      "Arrival",
+      "Interstellar"
+    ],
+    "correctAnswerIndex": 3,
+    "character": "Cooper",
+    "director": "Christopher Nolan",
+    "year": 2014,
+    "region": "world",
+    "explanation": "Matthew McConaughey'nin canlandırdığı Cooper'ın insanlığın keşif ruhunu özlediği unutulmaz monologdur.",
+    "difficulty": "orta"
+  },
+  {
+    "id": "qt25",
+    "quote": "Güç seninle olsun.",
+    "originalQuote": "May the Force be with you.",
+    "movie": "Star Wars: A New Hope",
+    "options": [
+      "Star Wars: A New Hope",
+      "Dune",
+      "Star Trek",
+      "Avatar"
+    ],
+    "correctAnswerIndex": 0,
+    "character": "Han Solo",
+    "director": "George Lucas",
+    "year": 1977,
+    "region": "world",
+    "explanation": "1977'den bu yana popüler kültürün en çok alıntılanan bilimkurgu selamlaşmasıdır.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt26",
+    "quote": "Dünyanın kralıyım!",
+    "originalQuote": "I'm the king of the world!",
+    "movie": "Titanic",
+    "options": [
+      "The Wolf of Wall Street",
+      "Titanic",
+      "The Great Gatsby",
+      "Catch Me If You Can"
+    ],
+    "correctAnswerIndex": 1,
+    "character": "Jack Dawson",
+    "director": "James Cameron",
+    "year": 1997,
+    "region": "world",
+    "explanation": "Jack'in geminin pruvasında rüzgâra karşı haykırdığı sahne 1990'lar sinemasının en ikonik karelerindendir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt27",
+    "quote": "Benim adım Maximus Decimus Meridius... Bu hayatta ya da ötekinde intikamımı alacağım.",
+    "originalQuote": "My name is Maximus Decimus Meridius... I will have my vengeance, in this life or the next.",
+    "movie": "Gladiator",
+    "options": [
+      "Troy",
+      "Braveheart",
+      "Gladiator",
+      "300"
+    ],
+    "correctAnswerIndex": 2,
+    "character": "Maximus",
+    "director": "Ridley Scott",
+    "year": 2000,
+    "region": "world",
+    "explanation": "Russell Crowe'un Kolezyum'da miğferini çıkarıp İmparator Commodus'a meydan okuduğu sahnedir.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt28",
+    "quote": "Ölü insanlar görüyorum.",
+    "originalQuote": "I see dead people.",
+    "movie": "The Sixth Sense",
+    "options": [
+      "The Others",
+      "The Shining",
+      "Get Out",
+      "The Sixth Sense"
+    ],
+    "correctAnswerIndex": 3,
+    "character": "Cole Sear",
+    "director": "M. Night Shyamalan",
+    "year": 1999,
+    "region": "world",
+    "explanation": "Haley Joel Osment'ın fısıldadığı bu cümle, sinema tarihinin en ünlü sürpriz sonlarından birine zemin hazırlar.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt29",
+    "quote": "Kıymetlimisss...",
+    "originalQuote": "My precious...",
+    "movie": "The Lord of the Rings: The Two Towers",
+    "options": [
+      "The Lord of the Rings: The Two Towers",
+      "Harry Potter and the Chamber of Secrets",
+      "Pan's Labyrinth",
+      "The Chronicles of Narnia"
+    ],
+    "correctAnswerIndex": 0,
+    "character": "Gollum",
+    "director": "Peter Jackson",
+    "year": 2002,
+    "region": "world",
+    "explanation": "Andy Serkis'in hareket yakalama performansıyla hayat verdiği Gollum'un Tek Yüzük'e olan saplantısını simgeler.",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "qt30",
+    "quote": "Biliyor musun, asla başarısız olmayan tek plan nedir? Hiç plan yapmamaktır.",
+    "originalQuote": "You know what kind of plan never fails? No plan.",
+    "movie": "Parasite",
+    "options": [
+      "Oldboy",
+      "Parasite",
+      "Memories of Murder",
+      "Burning"
+    ],
+    "correctAnswerIndex": 1,
+    "character": "Kim Ki-taek",
+    "director": "Bong Joon-ho",
+    "year": 2019,
+    "region": "world",
+    "explanation": "En İyi Film Oscar'ını kazanan ilk İngilizce dışı yapımın sınıf çatışmasını özetleyen çarpıcı repliğidir.",
+    "difficulty": "orta"
+  }
+]

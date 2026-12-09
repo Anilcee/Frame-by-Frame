@@ -1,0 +1,227 @@
+[
+  {
+    "id": "fm01",
+    "title": "Metropolis",
+    "year": 1927,
+    "director": "Fritz Lang",
+    "country": "Almanya",
+    "genre": "Bilimkurgu · Sessiz",
+    "tagline": "Beyin ile eller arasındaki aracı kalp olmalıdır.",
+    "overview": "Fütüristik bir kentte yeraltı işçileri ile gökyüzü seçkinleri arasındaki sınıf çatışmasını konu alan dışavurumcu başyapıt.",
+    "voteAverage": 8.3,
+    "frameUrls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Horst_von_Harbou_-_Metropolis_set_photograph_02.jpg/1280px-Horst_von_Harbou_-_Metropolis_set_photograph_02.jpg"
+    ],
+    "options": ["Metropolis", "Nosferatu", "The Cabinet of Dr. Caligari", "M"]
+  },
+  {
+    "id": "fm02",
+    "title": "Nosferatu",
+    "year": 1922,
+    "director": "F. W. Murnau",
+    "country": "Almanya",
+    "genre": "Korku · Sessiz",
+    "tagline": "Gölgesiyle gelen ölüm.",
+    "overview": "Kont Orlok’un Karpatlar’dan Wisborg kentine taşıdığı veba ve dehşeti anlatan sessiz korku klasiği.",
+    "voteAverage": 7.9,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/a/a8/Nosferatu_%281922%29_-_Count_Orlok_Climbing_Up_The_Stairs.gif"
+    ],
+    "options": ["Dracula", "Nosferatu", "Vampyr", "Faust"]
+  },
+  {
+    "id": "fm03",
+    "title": "The Cabinet of Dr. Caligari",
+    "year": 1920,
+    "director": "Robert Wiene",
+    "country": "Almanya",
+    "genre": "Gerilim · Dışavurumcu",
+    "tagline": "Çarpık gölgelerin ardındaki kâbus.",
+    "overview": "Bir kasaba panayırında uyurgezer Cesare’yi sergileyen gizemli Dr. Caligari’nin karanlık sırrını izler.",
+    "voteAverage": 8.0,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/c2/Das_Cabinet_des_Dr._Caligari_-_Conrad_Veidt_%28Cesare%29_-_photo_Franz_Xaver_Setzer.jpg"
+    ],
+    "options": ["The Golem", "Metropolis", "The Cabinet of Dr. Caligari", "Phantom"]
+  },
+  {
+    "id": "fm04",
+    "title": "Modern Times",
+    "year": 1936,
+    "director": "Charlie Chaplin",
+    "country": "ABD",
+    "genre": "Komedi · Dram",
+    "tagline": "Makine çağında insan kalabilmek.",
+    "overview": "Şarlo’nun dev fabrika dişlileri arasında sıkışıp kalan modern yaşam ve sanayi eleştirisi.",
+    "voteAverage": 8.5,
+    "frameUrls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Chaplin_-_Modern_Times.jpg/1280px-Chaplin_-_Modern_Times.jpg"
+    ],
+    "options": ["City Lights", "The Great Dictator", "The Kid", "Modern Times"]
+  },
+  {
+    "id": "fm05",
+    "title": "The Gold Rush",
+    "year": 1925,
+    "director": "Charlie Chaplin",
+    "country": "ABD",
+    "genre": "Macera · Komedi",
+    "tagline": "Altın peşindeki yalnız avcının kar fırtınası.",
+    "overview": "Klondike altın hücumu sırasında sert kış koşullarıyla boğuşan Küçük Serseri’nin unutulmaz öyküsü.",
+    "voteAverage": 8.1,
+    "frameUrls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Charlie_Chaplin_in_the_miner%27s_cabin%2C_publicity_still_for_The_Gold_Rush%2C_1924_%28restored%29.jpg/1280px-Charlie_Chaplin_in_the_miner%27s_cabin%2C_publicity_still_for_The_Gold_Rush%2C_1924_%28restored%29.jpg"
+    ],
+    "options": ["The Gold Rush", "The General", "Steamboat Bill, Jr.", "Sunrise"]
+  },
+  {
+    "id": "fm06",
+    "title": "Citizen Kane",
+    "year": 1941,
+    "director": "Orson Welles",
+    "country": "ABD",
+    "genre": "Dram · Gizem",
+    "tagline": "Son sözü 'Rosebud' ne anlama geliyordu?",
+    "overview": "Basın imparatoru Charles Foster Kane’in yükselişini ve yalnız düşüşünü bir gazetecinin gözünden araştırır.",
+    "voteAverage": 8.3,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/f/f4/Citizen-Kane-Mercury.jpg"
+    ],
+    "options": ["Touch of Evil", "Citizen Kane", "Sunset Boulevard", "The Third Man"]
+  },
+  {
+    "id": "fm07",
+    "title": "Casablanca",
+    "year": 1942,
+    "director": "Michael Curtiz",
+    "country": "ABD",
+    "genre": "Romantik · Dram",
+    "tagline": "Bizim her zaman Paris’imiz olacak.",
+    "overview": "II. Dünya Savaşı’nda Fas’taki Rick’s Café’de eski sevgililer Rick ve Ilsa’nın yolları yeniden kesişir.",
+    "voteAverage": 8.5,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/8/87/Casablanca%2C_Trailer_Screenshot.JPG"
+    ],
+    "options": ["Notorious", "The Maltese Falcon", "Casablanca", "To Have and Have Not"]
+  },
+  {
+    "id": "fm08",
+    "title": "Sunset Boulevard",
+    "year": 1950,
+    "director": "Billy Wilder",
+    "country": "ABD",
+    "genre": "Kara Film · Dram",
+    "tagline": "Ben hâlâ büyüğüm, küçülenler filmler!",
+    "overview": "Unutulmuş sessiz film yıldızı Norma Desmond’un malikânesine sığınan genç senarist Joe Gillis’in trajedisi.",
+    "voteAverage": 8.4,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sunset_Boulevard_13.jpg"
+    ],
+    "options": ["Double Indemnity", "All About Eve", "The Apartment", "Sunset Boulevard"]
+  },
+  {
+    "id": "fm09",
+    "title": "Rashomon",
+    "year": 1950,
+    "director": "Akira Kurosawa",
+    "country": "Japonya",
+    "genre": "Dram · Gizem",
+    "tagline": "Gerçek, onu anlatan kişinin gözündedir.",
+    "overview": "Bir ormanda işlenen suçun dört farklı tanık tarafından bambaşka biçimlerde anlatılmasını işleyen klasik.",
+    "voteAverage": 8.2,
+    "frameUrls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Rashomon_%281950%29_Press_Photo_of_Toshiro_Mifune_and_Machiko_Ky%C5%8D.jpg/1280px-Rashomon_%281950%29_Press_Photo_of_Toshiro_Mifune_and_Machiko_Ky%C5%8D.jpg"
+    ],
+    "options": ["Rashomon", "Seven Samurai", "Ikiru", "Throne of Blood"]
+  },
+  {
+    "id": "fm10",
+    "title": "The Kid",
+    "year": 1921,
+    "director": "Charlie Chaplin",
+    "country": "ABD",
+    "genre": "Komedi · Dram",
+    "tagline": "Bir gülümseme, belki bir gözyaşı.",
+    "overview": "Küçük Serseri’nin sokakta bulduğu terk edilmiş bir bebeği büyütmesini anlatan dokunaklı sessiz klasik.",
+    "voteAverage": 8.2,
+    "frameUrls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Chaplin_The_Kid.jpg/1280px-Chaplin_The_Kid.jpg"
+    ],
+    "options": ["City Lights", "The Kid", "The Circus", "Modern Times"]
+  },
+  {
+    "id": "fm11",
+    "title": "Bicycle Thieves",
+    "year": 1948,
+    "director": "Vittorio De Sica",
+    "country": "İtalya",
+    "genre": "Dram · Yeni Gerçekçilik",
+    "tagline": "Roma sokaklarında bir baba ile oğlunun umut arayışı.",
+    "overview": "İşini sürdürebilmek için tek umudu olan bisikleti çalınan Antonio ile küçük oğlu Bruno’nun Roma arayışı.",
+    "voteAverage": 8.3,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/5/5f/Bicycle-thieves-sitting.png"
+    ],
+    "options": ["Rome, Open City", "Umberto D.", "Bicycle Thieves", "La Strada"]
+  },
+  {
+    "id": "fm12",
+    "title": "The Maltese Falcon",
+    "year": 1941,
+    "director": "John Huston",
+    "country": "ABD",
+    "genre": "Kara Film · Gizem",
+    "tagline": "Düşlerin yapıldığı madde.",
+    "overview": "Özel dedektif Sam Spade’in, değer biçilemeyen bir heykelciğin peşindeki tehlikeli suçlularla yüzleşmesi.",
+    "voteAverage": 7.9,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/d/de/SamConfrontBrigMaltFalc1941Trailer.jpg"
+    ],
+    "options": ["The Big Sleep", "Casablanca", "The Maltese Falcon", "Laura"]
+  },
+  {
+    "id": "fm13",
+    "title": "Vertigo",
+    "year": 1958,
+    "director": "Alfred Hitchcock",
+    "country": "ABD",
+    "genre": "Gerilim · Gizem",
+    "tagline": "Yükseklik korkusu ve saplantının girdabı.",
+    "overview": "Emekli dedektif Scottie, eski bir arkadaşının karısı Madeleine’i takip ederken ölümcül bir gizeme sürüklenir.",
+    "voteAverage": 8.3,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/1/11/Vertigo_1958_trailer_bedroom.jpg"
+    ],
+    "options": ["Rear Window", "Psycho", "North by Northwest", "Vertigo"]
+  },
+  {
+    "id": "fm14",
+    "title": "Rear Window",
+    "year": 1954,
+    "director": "Alfred Hitchcock",
+    "country": "ABD",
+    "genre": "Gerilim · Gizem",
+    "tagline": "Karşı penceredeki sessiz tanıklık.",
+    "overview": "Bacağı kırıldığı için dairesine hapsolan fotoğrafçı Jefferies, karşı dairede bir cinayet işlendiğinden şüphelenir.",
+    "voteAverage": 8.5,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/a/a9/James_Stewart_in_Rear_Window_trailer.jpg"
+    ],
+    "options": ["Rear Window", "Dial M for Murder", "Rope", "The Birds"]
+  },
+  {
+    "id": "fm15",
+    "title": "Notorious",
+    "year": 1946,
+    "director": "Alfred Hitchcock",
+    "country": "ABD",
+    "genre": "Casusluk · Romantik",
+    "tagline": "Güven ve ihanet arasında bir aşk.",
+    "overview": "Ajan T.R. Devlin’in, Güney Amerika’daki Nazi şebekesine sızması için Alicia Huberman’ı görevlendirmesi.",
+    "voteAverage": 7.9,
+    "frameUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/6/62/Cary_Grant_Notorious.png"
+    ],
+    "options": ["Rebecca", "Spellbound", "Notorious", "Shadow of a Doubt"]
+  }
+]
